@@ -180,7 +180,7 @@ El tablero se organiza en seis dimensiones analíticas:
 
 Incluye indicadores clave de rendimiento, gráficos, tablas, filtros y controles interactivos que permiten explorar los resultados desde una perspectiva comercial y publicitaria.
 
-**Acceso al dashboard:** [Ver Reporte de Performance Digital]((https://datastudio.google.com/reporting/f0b01586-0e7f-48e0-8dc4-3f4de67cb6ab))
+**Acceso al dashboard:** [Ver Reporte de Performance Digital](https://datastudio.google.com/reporting/f0b01586-0e7f-48e0-8dc4-3f4de67cb6ab)
 
 ## 9. Reproducibilidad
 
