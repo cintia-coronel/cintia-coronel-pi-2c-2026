@@ -1,0 +1,601 @@
+﻿cliente_id,tipo_cliente,perfil_simulado,provincia,fecha_alta
+MEK-C00001,B2C,Insumos frecuentes,CABA,2025-06-22
+MEK-C00002,B2C,Insumos frecuentes,Buenos Aires,2025-04-07
+MEK-C00003,B2C,Compra ocasional,CABA,2025-10-22
+MEK-C00004,B2B,Compra ocasional,Buenos Aires,2025-09-24
+MEK-C00005,B2C,Insumos frecuentes,Buenos Aires,2025-12-28
+MEK-C00006,B2C,Compra ocasional,CABA,2025-11-26
+MEK-C00007,B2C,Compra ocasional,Buenos Aires,2025-04-27
+MEK-C00008,B2C,Insumos frecuentes,Otras,2025-07-22
+MEK-C00009,B2C,Insumos frecuentes,Córdoba,2025-05-08
+MEK-C00010,B2C,Compra ocasional,Córdoba,2025-02-28
+MEK-C00011,B2C,Insumos frecuentes,CABA,2025-09-12
+MEK-C00012,B2C,Insumos frecuentes,Buenos Aires,2025-04-06
+MEK-C00013,B2C,Insumos frecuentes,CABA,2025-05-05
+MEK-C00014,B2C,Compra ocasional,CABA,2025-11-22
+MEK-C00015,B2C,Insumos frecuentes,Córdoba,2025-11-15
+MEK-C00016,B2C,Compra ocasional,Buenos Aires,2025-01-31
+MEK-C00017,B2C,Insumos frecuentes,Buenos Aires,2025-04-06
+MEK-C00018,B2C,Equipamiento,Buenos Aires,2025-12-24
+MEK-C00019,B2B,Insumos frecuentes,CABA,2025-10-22
+MEK-C00020,B2C,Insumos frecuentes,Buenos Aires,2025-08-09
+MEK-C00021,B2C,Equipamiento,Buenos Aires,2025-12-13
+MEK-C00022,B2C,Insumos frecuentes,Mendoza,2025-01-21
+MEK-C00023,B2C,Compra ocasional,CABA,2025-09-15
+MEK-C00024,B2C,Compra ocasional,CABA,2025-01-02
+MEK-C00025,B2C,Equipamiento,CABA,2025-08-30
+MEK-C00026,B2C,Compra ocasional,Córdoba,2025-06-13
+MEK-C00027,B2C,Insumos frecuentes,Buenos Aires,2025-07-10
+MEK-C00028,B2C,Compra ocasional,Buenos Aires,2025-02-20
+MEK-C00029,B2C,Compra ocasional,CABA,2025-03-13
+MEK-C00030,B2C,Compra ocasional,CABA,2025-12-19
+MEK-C00031,B2C,Insumos frecuentes,Buenos Aires,2025-09-25
+MEK-C00032,B2C,Equipamiento,CABA,2025-08-19
+MEK-C00033,B2C,Insumos frecuentes,Buenos Aires,2025-11-08
+MEK-C00034,B2C,Equipamiento,Buenos Aires,2025-11-10
+MEK-C00035,B2C,Compra ocasional,Córdoba,2025-01-30
+MEK-C00036,B2C,Compra ocasional,Buenos Aires,2025-09-20
+MEK-C00037,B2C,Insumos frecuentes,CABA,2025-12-25
+MEK-C00038,B2C,Insumos frecuentes,Buenos Aires,2025-03-16
+MEK-C00039,B2C,Compra ocasional,Buenos Aires,2025-04-24
+MEK-C00040,B2C,Compra ocasional,CABA,2025-05-31
+MEK-C00041,B2B,Compra ocasional,Buenos Aires,2025-06-13
+MEK-C00042,B2C,Insumos frecuentes,Buenos Aires,2025-12-20
+MEK-C00043,B2C,Insumos frecuentes,Buenos Aires,2025-08-06
+MEK-C00044,B2C,Compra ocasional,Mendoza,2025-04-24
+MEK-C00045,B2B,Insumos frecuentes,CABA,2025-01-13
+MEK-C00046,B2C,Insumos frecuentes,CABA,2025-04-11
+MEK-C00047,B2C,Insumos frecuentes,Otras,2025-03-10
+MEK-C00048,B2C,Equipamiento,Buenos Aires,2025-09-04
+MEK-C00049,B2C,Compra ocasional,Mendoza,2025-12-05
+MEK-C00050,B2C,Equipamiento,Buenos Aires,2025-01-18
+MEK-C00051,B2C,Compra ocasional,Buenos Aires,2025-06-08
+MEK-C00052,B2C,Compra ocasional,CABA,2025-06-28
+MEK-C00053,B2C,Insumos frecuentes,Córdoba,2025-09-07
+MEK-C00054,B2C,Compra ocasional,CABA,2025-07-22
+MEK-C00055,B2C,Insumos frecuentes,CABA,2025-11-01
+MEK-C00056,B2C,Insumos frecuentes,CABA,2025-06-14
+MEK-C00057,B2C,Compra ocasional,Buenos Aires,2025-07-10
+MEK-C00058,B2C,Insumos frecuentes,CABA,2025-07-24
+MEK-C00059,B2C,Insumos frecuentes,CABA,2025-12-14
+MEK-C00060,B2C,Insumos frecuentes,Santa Fe,2025-06-17
+MEK-C00061,B2C,Insumos frecuentes,CABA,2025-01-23
+MEK-C00062,B2C,Compra ocasional,Córdoba,2025-01-10
+MEK-C00063,B2B,Insumos frecuentes,Buenos Aires,2025-07-13
+MEK-C00064,B2C,Insumos frecuentes,Buenos Aires,2025-04-17
+MEK-C00065,B2C,Equipamiento,Mendoza,2025-08-01
+MEK-C00066,B2C,Insumos frecuentes,CABA,2025-09-03
+MEK-C00067,B2C,Compra ocasional,Buenos Aires,2025-06-13
+MEK-C00068,B2C,Insumos frecuentes,CABA,2025-01-15
+MEK-C00069,B2B,Compra ocasional,CABA,2025-03-18
+MEK-C00070,B2C,Compra ocasional,Otras,2025-01-24
+MEK-C00071,B2C,Compra ocasional,Buenos Aires,2025-02-17
+MEK-C00072,B2C,Compra ocasional,CABA,2025-02-03
+MEK-C00073,B2C,Compra ocasional,Buenos Aires,2025-08-10
+MEK-C00074,B2C,Compra ocasional,Buenos Aires,2025-07-30
+MEK-C00075,B2C,Compra ocasional,Buenos Aires,2025-07-15
+MEK-C00076,B2C,Insumos frecuentes,Buenos Aires,2025-07-11
+MEK-C00077,B2C,Equipamiento,CABA,2025-04-04
+MEK-C00078,B2C,Compra ocasional,Buenos Aires,2025-02-21
+MEK-C00079,B2C,Insumos frecuentes,Buenos Aires,2025-12-10
+MEK-C00080,B2C,Compra ocasional,Buenos Aires,2025-07-05
+MEK-C00081,B2B,Compra ocasional,CABA,2025-02-14
+MEK-C00082,B2C,Equipamiento,Córdoba,2025-02-12
+MEK-C00083,B2C,Compra ocasional,Buenos Aires,2025-06-28
+MEK-C00084,B2C,Insumos frecuentes,Mendoza,2025-08-24
+MEK-C00085,B2C,Insumos frecuentes,Buenos Aires,2025-05-30
+MEK-C00086,B2C,Compra ocasional,Buenos Aires,2025-03-10
+MEK-C00087,B2C,Insumos frecuentes,Buenos Aires,2025-06-08
+MEK-C00088,B2C,Compra ocasional,Córdoba,2025-10-09
+MEK-C00089,B2C,Compra ocasional,CABA,2025-08-19
+MEK-C00090,B2C,Equipamiento,CABA,2025-01-19
+MEK-C00091,B2C,Insumos frecuentes,Buenos Aires,2025-05-02
+MEK-C00092,B2C,Insumos frecuentes,CABA,2025-09-05
+MEK-C00093,B2C,Insumos frecuentes,Buenos Aires,2025-01-10
+MEK-C00094,B2C,Compra ocasional,Otras,2025-02-14
+MEK-C00095,B2C,Compra ocasional,Otras,2025-08-13
+MEK-C00096,B2C,Insumos frecuentes,CABA,2025-01-23
+MEK-C00097,B2C,Insumos frecuentes,CABA,2025-04-16
+MEK-C00098,B2C,Insumos frecuentes,Buenos Aires,2025-11-29
+MEK-C00099,B2C,Insumos frecuentes,Buenos Aires,2025-08-12
+MEK-C00100,B2C,Equipamiento,Buenos Aires,2025-09-27
+MEK-C00101,B2C,Compra ocasional,CABA,2025-10-28
+MEK-C00102,B2B,Insumos frecuentes,Buenos Aires,2025-09-15
+MEK-C00103,B2B,Compra ocasional,Córdoba,2025-11-13
+MEK-C00104,B2C,Compra ocasional,CABA,2025-02-28
+MEK-C00105,B2C,Insumos frecuentes,CABA,2025-04-01
+MEK-C00106,B2C,Insumos frecuentes,Córdoba,2025-02-22
+MEK-C00107,B2C,Insumos frecuentes,CABA,2025-06-12
+MEK-C00108,B2C,Insumos frecuentes,Buenos Aires,2025-01-19
+MEK-C00109,B2C,Insumos frecuentes,Otras,2025-07-06
+MEK-C00110,B2C,Equipamiento,Buenos Aires,2025-02-16
+MEK-C00111,B2C,Compra ocasional,Otras,2025-11-04
+MEK-C00112,B2C,Compra ocasional,Otras,2025-09-10
+MEK-C00113,B2C,Compra ocasional,CABA,2025-02-06
+MEK-C00114,B2C,Compra ocasional,CABA,2025-01-19
+MEK-C00115,B2C,Equipamiento,Córdoba,2025-10-29
+MEK-C00116,B2C,Insumos frecuentes,Buenos Aires,2025-05-20
+MEK-C00117,B2C,Equipamiento,Buenos Aires,2025-03-10
+MEK-C00118,B2C,Compra ocasional,Buenos Aires,2025-04-25
+MEK-C00119,B2C,Insumos frecuentes,Otras,2025-06-14
+MEK-C00120,B2C,Compra ocasional,CABA,2025-01-04
+MEK-C00121,B2C,Compra ocasional,CABA,2025-10-13
+MEK-C00122,B2C,Insumos frecuentes,CABA,2025-02-20
+MEK-C00123,B2C,Compra ocasional,CABA,2025-11-05
+MEK-C00124,B2C,Insumos frecuentes,Mendoza,2025-06-27
+MEK-C00125,B2C,Insumos frecuentes,Otras,2025-01-15
+MEK-C00126,B2C,Compra ocasional,Buenos Aires,2025-04-21
+MEK-C00127,B2C,Insumos frecuentes,Santa Fe,2025-06-04
+MEK-C00128,B2C,Insumos frecuentes,CABA,2025-01-21
+MEK-C00129,B2C,Compra ocasional,CABA,2025-05-13
+MEK-C00130,B2C,Compra ocasional,Buenos Aires,2025-08-04
+MEK-C00131,B2C,Equipamiento,CABA,2025-08-11
+MEK-C00132,B2C,Insumos frecuentes,Buenos Aires,2025-09-25
+MEK-C00133,B2C,Compra ocasional,Buenos Aires,2025-01-23
+MEK-C00134,B2C,Equipamiento,Otras,2025-05-27
+MEK-C00135,B2C,Insumos frecuentes,Córdoba,2025-05-05
+MEK-C00136,B2C,Compra ocasional,Buenos Aires,2025-06-02
+MEK-C00137,B2B,Insumos frecuentes,Santa Fe,2025-01-09
+MEK-C00138,B2C,Compra ocasional,CABA,2025-12-27
+MEK-C00139,B2C,Insumos frecuentes,Otras,2025-03-27
+MEK-C00140,B2C,Compra ocasional,Mendoza,2025-10-24
+MEK-C00141,B2C,Insumos frecuentes,Buenos Aires,2025-07-21
+MEK-C00142,B2B,Insumos frecuentes,Córdoba,2025-02-27
+MEK-C00143,B2C,Equipamiento,Otras,2025-01-17
+MEK-C00144,B2C,Insumos frecuentes,Buenos Aires,2025-12-16
+MEK-C00145,B2C,Insumos frecuentes,CABA,2025-12-08
+MEK-C00146,B2C,Insumos frecuentes,Buenos Aires,2025-02-14
+MEK-C00147,B2C,Insumos frecuentes,CABA,2025-05-14
+MEK-C00148,B2C,Compra ocasional,CABA,2025-12-11
+MEK-C00149,B2C,Equipamiento,CABA,2025-02-08
+MEK-C00150,B2C,Compra ocasional,Buenos Aires,2025-12-25
+MEK-C00151,B2B,Insumos frecuentes,Santa Fe,2025-11-22
+MEK-C00152,B2B,Compra ocasional,CABA,2025-02-27
+MEK-C00153,B2C,Compra ocasional,Santa Fe,2025-10-20
+MEK-C00154,B2C,Equipamiento,CABA,2025-12-06
+MEK-C00155,B2B,Insumos frecuentes,Buenos Aires,2025-12-29
+MEK-C00156,B2C,Insumos frecuentes,Buenos Aires,2025-02-10
+MEK-C00157,B2C,Insumos frecuentes,CABA,2025-03-14
+MEK-C00158,B2C,Equipamiento,Buenos Aires,2025-03-09
+MEK-C00159,B2C,Equipamiento,CABA,2025-12-29
+MEK-C00160,B2C,Compra ocasional,CABA,2025-12-08
+MEK-C00161,B2C,Compra ocasional,Buenos Aires,2025-11-19
+MEK-C00162,B2C,Compra ocasional,CABA,2025-03-18
+MEK-C00163,B2C,Insumos frecuentes,Córdoba,2025-03-18
+MEK-C00164,B2B,Compra ocasional,Buenos Aires,2025-12-10
+MEK-C00165,B2C,Insumos frecuentes,Mendoza,2025-04-11
+MEK-C00166,B2B,Compra ocasional,CABA,2025-04-11
+MEK-C00167,B2C,Compra ocasional,CABA,2025-02-18
+MEK-C00168,B2C,Compra ocasional,CABA,2025-08-03
+MEK-C00169,B2C,Compra ocasional,Córdoba,2025-08-10
+MEK-C00170,B2C,Compra ocasional,Otras,2025-03-28
+MEK-C00171,B2C,Insumos frecuentes,Buenos Aires,2025-12-23
+MEK-C00172,B2C,Insumos frecuentes,CABA,2025-03-21
+MEK-C00173,B2C,Compra ocasional,Córdoba,2025-10-11
+MEK-C00174,B2C,Compra ocasional,Buenos Aires,2025-09-26
+MEK-C00175,B2B,Equipamiento,Otras,2025-10-25
+MEK-C00176,B2B,Compra ocasional,CABA,2025-12-30
+MEK-C00177,B2C,Insumos frecuentes,Buenos Aires,2025-12-28
+MEK-C00178,B2C,Insumos frecuentes,CABA,2025-02-01
+MEK-C00179,B2C,Insumos frecuentes,Mendoza,2025-01-02
+MEK-C00180,B2C,Equipamiento,Santa Fe,2025-01-07
+MEK-C00181,B2C,Compra ocasional,Santa Fe,2025-10-06
+MEK-C00182,B2C,Insumos frecuentes,Buenos Aires,2025-07-09
+MEK-C00183,B2C,Compra ocasional,Santa Fe,2025-07-15
+MEK-C00184,B2C,Compra ocasional,CABA,2025-07-14
+MEK-C00185,B2C,Equipamiento,CABA,2025-06-01
+MEK-C00186,B2C,Insumos frecuentes,Córdoba,2025-02-14
+MEK-C00187,B2C,Insumos frecuentes,Buenos Aires,2025-03-20
+MEK-C00188,B2C,Insumos frecuentes,Córdoba,2025-06-02
+MEK-C00189,B2C,Equipamiento,Buenos Aires,2025-05-22
+MEK-C00190,B2C,Compra ocasional,CABA,2025-11-11
+MEK-C00191,B2C,Compra ocasional,Córdoba,2025-02-16
+MEK-C00192,B2C,Insumos frecuentes,CABA,2025-11-26
+MEK-C00193,B2C,Compra ocasional,CABA,2025-02-03
+MEK-C00194,B2B,Compra ocasional,Santa Fe,2025-05-14
+MEK-C00195,B2C,Equipamiento,Buenos Aires,2025-07-20
+MEK-C00196,B2C,Insumos frecuentes,CABA,2025-09-05
+MEK-C00197,B2C,Compra ocasional,Buenos Aires,2025-08-24
+MEK-C00198,B2C,Compra ocasional,Córdoba,2025-09-22
+MEK-C00199,B2C,Compra ocasional,Buenos Aires,2025-02-01
+MEK-C00200,B2C,Insumos frecuentes,Santa Fe,2025-07-29
+MEK-C00201,B2C,Equipamiento,Buenos Aires,2025-10-28
+MEK-C00202,B2B,Insumos frecuentes,CABA,2025-11-05
+MEK-C00203,B2B,Insumos frecuentes,Buenos Aires,2025-10-04
+MEK-C00204,B2C,Compra ocasional,Buenos Aires,2025-07-18
+MEK-C00205,B2C,Compra ocasional,Buenos Aires,2025-08-02
+MEK-C00206,B2C,Compra ocasional,Buenos Aires,2025-08-07
+MEK-C00207,B2C,Compra ocasional,CABA,2025-03-29
+MEK-C00208,B2C,Compra ocasional,Buenos Aires,2025-10-18
+MEK-C00209,B2B,Compra ocasional,Córdoba,2025-12-30
+MEK-C00210,B2C,Equipamiento,Córdoba,2025-03-12
+MEK-C00211,B2C,Equipamiento,Buenos Aires,2025-06-14
+MEK-C00212,B2C,Insumos frecuentes,Córdoba,2025-08-14
+MEK-C00213,B2B,Compra ocasional,CABA,2025-04-22
+MEK-C00214,B2C,Insumos frecuentes,Buenos Aires,2025-07-09
+MEK-C00215,B2C,Compra ocasional,Santa Fe,2025-06-07
+MEK-C00216,B2B,Compra ocasional,Santa Fe,2025-01-17
+MEK-C00217,B2C,Equipamiento,CABA,2025-09-05
+MEK-C00218,B2C,Insumos frecuentes,Córdoba,2025-09-05
+MEK-C00219,B2C,Compra ocasional,CABA,2025-05-17
+MEK-C00220,B2C,Insumos frecuentes,CABA,2025-05-21
+MEK-C00221,B2C,Equipamiento,Córdoba,2025-08-29
+MEK-C00222,B2C,Compra ocasional,CABA,2025-01-26
+MEK-C00223,B2C,Insumos frecuentes,Córdoba,2025-05-24
+MEK-C00224,B2C,Insumos frecuentes,Buenos Aires,2025-10-08
+MEK-C00225,B2C,Compra ocasional,CABA,2025-04-10
+MEK-C00226,B2B,Compra ocasional,Buenos Aires,2025-04-07
+MEK-C00227,B2B,Compra ocasional,Córdoba,2025-08-16
+MEK-C00228,B2C,Insumos frecuentes,Buenos Aires,2025-06-11
+MEK-C00229,B2C,Insumos frecuentes,Córdoba,2025-01-20
+MEK-C00230,B2C,Compra ocasional,CABA,2025-06-17
+MEK-C00231,B2C,Compra ocasional,Buenos Aires,2025-06-01
+MEK-C00232,B2C,Insumos frecuentes,Buenos Aires,2025-11-23
+MEK-C00233,B2C,Equipamiento,CABA,2025-01-29
+MEK-C00234,B2B,Compra ocasional,Buenos Aires,2025-07-12
+MEK-C00235,B2B,Equipamiento,CABA,2025-04-10
+MEK-C00236,B2C,Compra ocasional,Otras,2025-09-02
+MEK-C00237,B2C,Insumos frecuentes,Córdoba,2025-11-30
+MEK-C00238,B2B,Insumos frecuentes,Buenos Aires,2025-09-24
+MEK-C00239,B2C,Insumos frecuentes,CABA,2025-11-22
+MEK-C00240,B2B,Insumos frecuentes,Buenos Aires,2025-09-22
+MEK-C00241,B2C,Compra ocasional,CABA,2025-08-06
+MEK-C00242,B2C,Insumos frecuentes,CABA,2025-02-14
+MEK-C00243,B2C,Insumos frecuentes,Buenos Aires,2025-10-28
+MEK-C00244,B2C,Compra ocasional,CABA,2025-07-02
+MEK-C00245,B2C,Equipamiento,Otras,2025-12-26
+MEK-C00246,B2C,Insumos frecuentes,Buenos Aires,2025-05-25
+MEK-C00247,B2C,Compra ocasional,CABA,2025-08-16
+MEK-C00248,B2C,Compra ocasional,Buenos Aires,2025-02-10
+MEK-C00249,B2B,Compra ocasional,Buenos Aires,2025-04-27
+MEK-C00250,B2C,Compra ocasional,Santa Fe,2025-08-14
+MEK-C00251,B2C,Insumos frecuentes,CABA,2025-11-05
+MEK-C00252,B2C,Compra ocasional,Buenos Aires,2025-02-25
+MEK-C00253,B2C,Compra ocasional,Buenos Aires,2025-02-19
+MEK-C00254,B2C,Compra ocasional,Buenos Aires,2025-10-22
+MEK-C00255,B2C,Insumos frecuentes,Buenos Aires,2025-12-13
+MEK-C00256,B2B,Compra ocasional,Buenos Aires,2025-08-01
+MEK-C00257,B2C,Compra ocasional,CABA,2025-11-23
+MEK-C00258,B2C,Insumos frecuentes,Santa Fe,2025-12-26
+MEK-C00259,B2C,Compra ocasional,Buenos Aires,2025-05-16
+MEK-C00260,B2C,Insumos frecuentes,Santa Fe,2025-08-07
+MEK-C00261,B2C,Compra ocasional,Santa Fe,2025-03-09
+MEK-C00262,B2C,Compra ocasional,CABA,2025-07-05
+MEK-C00263,B2C,Equipamiento,CABA,2025-11-01
+MEK-C00264,B2C,Compra ocasional,Córdoba,2025-08-26
+MEK-C00265,B2B,Insumos frecuentes,Santa Fe,2025-02-10
+MEK-C00266,B2C,Compra ocasional,Mendoza,2025-07-20
+MEK-C00267,B2C,Compra ocasional,Buenos Aires,2025-11-29
+MEK-C00268,B2C,Equipamiento,CABA,2025-09-09
+MEK-C00269,B2B,Insumos frecuentes,Buenos Aires,2025-08-14
+MEK-C00270,B2C,Compra ocasional,CABA,2025-12-12
+MEK-C00271,B2C,Insumos frecuentes,CABA,2025-03-28
+MEK-C00272,B2C,Compra ocasional,Buenos Aires,2025-03-02
+MEK-C00273,B2C,Insumos frecuentes,Buenos Aires,2025-07-10
+MEK-C00274,B2C,Insumos frecuentes,CABA,2025-09-27
+MEK-C00275,B2C,Compra ocasional,CABA,2025-11-23
+MEK-C00276,B2C,Compra ocasional,CABA,2025-08-17
+MEK-C00277,B2C,Insumos frecuentes,Buenos Aires,2025-01-30
+MEK-C00278,B2C,Insumos frecuentes,CABA,2025-10-06
+MEK-C00279,B2C,Insumos frecuentes,Santa Fe,2025-04-09
+MEK-C00280,B2C,Compra ocasional,Córdoba,2025-10-25
+MEK-C00281,B2C,Insumos frecuentes,Buenos Aires,2025-07-22
+MEK-C00282,B2C,Compra ocasional,Córdoba,2025-11-26
+MEK-C00283,B2C,Equipamiento,CABA,2025-08-23
+MEK-C00284,B2C,Equipamiento,Buenos Aires,2025-04-03
+MEK-C00285,B2C,Insumos frecuentes,CABA,2025-07-03
+MEK-C00286,B2B,Equipamiento,Otras,2025-02-09
+MEK-C00287,B2B,Compra ocasional,Buenos Aires,2025-07-01
+MEK-C00288,B2C,Insumos frecuentes,Buenos Aires,2025-08-01
+MEK-C00289,B2C,Insumos frecuentes,Otras,2025-08-31
+MEK-C00290,B2C,Compra ocasional,Santa Fe,2025-01-06
+MEK-C00291,B2C,Insumos frecuentes,Buenos Aires,2025-08-12
+MEK-C00292,B2B,Compra ocasional,Otras,2025-11-18
+MEK-C00293,B2C,Insumos frecuentes,CABA,2025-09-03
+MEK-C00294,B2C,Compra ocasional,CABA,2025-01-08
+MEK-C00295,B2B,Insumos frecuentes,Otras,2025-05-28
+MEK-C00296,B2C,Insumos frecuentes,Santa Fe,2025-07-09
+MEK-C00297,B2C,Compra ocasional,Otras,2025-10-21
+MEK-C00298,B2C,Insumos frecuentes,CABA,2025-12-21
+MEK-C00299,B2C,Equipamiento,CABA,2025-09-27
+MEK-C00300,B2C,Insumos frecuentes,Buenos Aires,2025-05-30
+MEK-C00301,B2B,Compra ocasional,CABA,2025-02-07
+MEK-C00302,B2C,Insumos frecuentes,Otras,2025-10-03
+MEK-C00303,B2B,Insumos frecuentes,Córdoba,2025-01-15
+MEK-C00304,B2C,Equipamiento,Santa Fe,2025-09-01
+MEK-C00305,B2C,Compra ocasional,CABA,2025-03-31
+MEK-C00306,B2C,Compra ocasional,CABA,2025-08-16
+MEK-C00307,B2C,Compra ocasional,Otras,2025-06-09
+MEK-C00308,B2C,Insumos frecuentes,Mendoza,2025-08-17
+MEK-C00309,B2C,Insumos frecuentes,Buenos Aires,2025-04-26
+MEK-C00310,B2C,Insumos frecuentes,Buenos Aires,2025-07-21
+MEK-C00311,B2B,Compra ocasional,Buenos Aires,2025-01-14
+MEK-C00312,B2C,Insumos frecuentes,Mendoza,2025-12-26
+MEK-C00313,B2C,Equipamiento,Buenos Aires,2025-02-15
+MEK-C00314,B2B,Compra ocasional,CABA,2025-09-25
+MEK-C00315,B2B,Insumos frecuentes,Buenos Aires,2025-09-27
+MEK-C00316,B2C,Insumos frecuentes,Mendoza,2025-12-18
+MEK-C00317,B2C,Equipamiento,Buenos Aires,2025-04-25
+MEK-C00318,B2C,Compra ocasional,CABA,2025-03-23
+MEK-C00319,B2C,Compra ocasional,Buenos Aires,2025-10-26
+MEK-C00320,B2C,Equipamiento,CABA,2025-12-21
+MEK-C00321,B2C,Compra ocasional,CABA,2025-06-22
+MEK-C00322,B2C,Insumos frecuentes,Buenos Aires,2025-09-29
+MEK-C00323,B2C,Compra ocasional,Santa Fe,2025-05-06
+MEK-C00324,B2C,Compra ocasional,Otras,2025-09-11
+MEK-C00325,B2C,Equipamiento,Buenos Aires,2025-06-25
+MEK-C00326,B2C,Compra ocasional,Mendoza,2025-04-07
+MEK-C00327,B2C,Insumos frecuentes,CABA,2025-04-05
+MEK-C00328,B2C,Insumos frecuentes,CABA,2025-04-12
+MEK-C00329,B2C,Compra ocasional,Mendoza,2025-10-23
+MEK-C00330,B2C,Equipamiento,Santa Fe,2025-08-21
+MEK-C00331,B2C,Insumos frecuentes,Buenos Aires,2025-03-26
+MEK-C00332,B2C,Compra ocasional,CABA,2025-11-06
+MEK-C00333,B2C,Compra ocasional,CABA,2025-05-27
+MEK-C00334,B2C,Compra ocasional,Buenos Aires,2025-12-18
+MEK-C00335,B2C,Insumos frecuentes,CABA,2025-02-12
+MEK-C00336,B2B,Insumos frecuentes,Buenos Aires,2025-06-26
+MEK-C00337,B2B,Compra ocasional,CABA,2025-07-02
+MEK-C00338,B2C,Compra ocasional,Buenos Aires,2025-07-08
+MEK-C00339,B2C,Insumos frecuentes,CABA,2025-12-25
+MEK-C00340,B2C,Compra ocasional,Buenos Aires,2025-07-01
+MEK-C00341,B2C,Compra ocasional,Buenos Aires,2025-03-04
+MEK-C00342,B2C,Insumos frecuentes,Córdoba,2025-01-16
+MEK-C00343,B2C,Insumos frecuentes,Córdoba,2025-11-14
+MEK-C00344,B2B,Equipamiento,Córdoba,2025-08-13
+MEK-C00345,B2C,Equipamiento,CABA,2025-03-09
+MEK-C00346,B2B,Compra ocasional,Buenos Aires,2025-02-06
+MEK-C00347,B2C,Compra ocasional,Santa Fe,2025-03-19
+MEK-C00348,B2C,Insumos frecuentes,Buenos Aires,2025-08-13
+MEK-C00349,B2C,Insumos frecuentes,Buenos Aires,2025-02-14
+MEK-C00350,B2C,Insumos frecuentes,Buenos Aires,2025-08-02
+MEK-C00351,B2C,Equipamiento,CABA,2025-12-08
+MEK-C00352,B2C,Insumos frecuentes,Santa Fe,2025-01-19
+MEK-C00353,B2B,Insumos frecuentes,Otras,2025-12-10
+MEK-C00354,B2C,Insumos frecuentes,CABA,2025-08-29
+MEK-C00355,B2C,Equipamiento,CABA,2025-03-09
+MEK-C00356,B2B,Compra ocasional,CABA,2025-12-08
+MEK-C00357,B2C,Compra ocasional,CABA,2025-10-14
+MEK-C00358,B2B,Insumos frecuentes,Buenos Aires,2025-05-03
+MEK-C00359,B2C,Equipamiento,Buenos Aires,2025-07-16
+MEK-C00360,B2B,Compra ocasional,Buenos Aires,2025-09-10
+MEK-C00361,B2B,Insumos frecuentes,CABA,2025-02-10
+MEK-C00362,B2C,Compra ocasional,Buenos Aires,2025-08-16
+MEK-C00363,B2C,Equipamiento,Santa Fe,2025-03-07
+MEK-C00364,B2C,Insumos frecuentes,Santa Fe,2025-05-10
+MEK-C00365,B2C,Insumos frecuentes,Otras,2025-05-13
+MEK-C00366,B2B,Compra ocasional,Buenos Aires,2025-03-22
+MEK-C00367,B2C,Equipamiento,Santa Fe,2025-08-16
+MEK-C00368,B2C,Compra ocasional,Santa Fe,2025-03-14
+MEK-C00369,B2B,Compra ocasional,Santa Fe,2025-12-02
+MEK-C00370,B2C,Insumos frecuentes,Otras,2025-12-06
+MEK-C00371,B2C,Compra ocasional,Otras,2025-05-01
+MEK-C00372,B2C,Equipamiento,Otras,2025-11-18
+MEK-C00373,B2C,Insumos frecuentes,Buenos Aires,2025-10-06
+MEK-C00374,B2C,Compra ocasional,Santa Fe,2025-02-01
+MEK-C00375,B2B,Insumos frecuentes,Buenos Aires,2025-01-16
+MEK-C00376,B2B,Insumos frecuentes,Buenos Aires,2025-05-30
+MEK-C00377,B2C,Equipamiento,Santa Fe,2025-04-28
+MEK-C00378,B2C,Insumos frecuentes,Santa Fe,2025-07-16
+MEK-C00379,B2C,Compra ocasional,Mendoza,2025-01-13
+MEK-C00380,B2C,Insumos frecuentes,Buenos Aires,2025-09-18
+MEK-C00381,B2B,Insumos frecuentes,Buenos Aires,2025-05-06
+MEK-C00382,B2C,Equipamiento,CABA,2025-12-03
+MEK-C00383,B2C,Equipamiento,CABA,2025-09-16
+MEK-C00384,B2C,Insumos frecuentes,CABA,2025-07-20
+MEK-C00385,B2C,Equipamiento,Santa Fe,2025-06-12
+MEK-C00386,B2C,Insumos frecuentes,Buenos Aires,2025-01-17
+MEK-C00387,B2C,Insumos frecuentes,Otras,2025-10-11
+MEK-C00388,B2C,Compra ocasional,Córdoba,2025-10-04
+MEK-C00389,B2C,Insumos frecuentes,Buenos Aires,2025-04-27
+MEK-C00390,B2B,Insumos frecuentes,CABA,2025-07-05
+MEK-C00391,B2C,Equipamiento,Buenos Aires,2025-03-25
+MEK-C00392,B2C,Equipamiento,CABA,2025-03-04
+MEK-C00393,B2C,Compra ocasional,Buenos Aires,2025-12-04
+MEK-C00394,B2C,Insumos frecuentes,CABA,2025-05-14
+MEK-C00395,B2C,Equipamiento,Buenos Aires,2025-10-22
+MEK-C00396,B2C,Equipamiento,Buenos Aires,2025-07-13
+MEK-C00397,B2C,Compra ocasional,Buenos Aires,2025-05-26
+MEK-C00398,B2C,Insumos frecuentes,Otras,2025-10-20
+MEK-C00399,B2C,Insumos frecuentes,Córdoba,2025-08-07
+MEK-C00400,B2C,Compra ocasional,Buenos Aires,2025-07-17
+MEK-C00401,B2C,Compra ocasional,CABA,2025-05-24
+MEK-C00402,B2B,Compra ocasional,Buenos Aires,2025-06-27
+MEK-C00403,B2C,Insumos frecuentes,Santa Fe,2025-12-15
+MEK-C00404,B2C,Compra ocasional,CABA,2025-10-19
+MEK-C00405,B2C,Insumos frecuentes,CABA,2025-04-10
+MEK-C00406,B2C,Compra ocasional,Santa Fe,2025-06-15
+MEK-C00407,B2C,Compra ocasional,Mendoza,2025-12-17
+MEK-C00408,B2C,Insumos frecuentes,Buenos Aires,2025-10-07
+MEK-C00409,B2C,Compra ocasional,CABA,2025-06-06
+MEK-C00410,B2C,Insumos frecuentes,Mendoza,2025-07-24
+MEK-C00411,B2C,Compra ocasional,CABA,2025-03-20
+MEK-C00412,B2C,Equipamiento,Córdoba,2025-06-23
+MEK-C00413,B2C,Insumos frecuentes,Buenos Aires,2025-12-07
+MEK-C00414,B2C,Insumos frecuentes,CABA,2025-12-10
+MEK-C00415,B2C,Compra ocasional,CABA,2025-07-19
+MEK-C00416,B2C,Compra ocasional,Otras,2025-10-12
+MEK-C00417,B2C,Insumos frecuentes,CABA,2025-01-01
+MEK-C00418,B2C,Equipamiento,Córdoba,2025-04-04
+MEK-C00419,B2C,Insumos frecuentes,Buenos Aires,2025-05-24
+MEK-C00420,B2C,Compra ocasional,Córdoba,2025-04-01
+MEK-C00421,B2C,Equipamiento,Buenos Aires,2025-01-25
+MEK-C00422,B2B,Compra ocasional,CABA,2025-01-22
+MEK-C00423,B2B,Compra ocasional,Otras,2025-02-03
+MEK-C00424,B2B,Compra ocasional,Buenos Aires,2025-03-28
+MEK-C00425,B2C,Insumos frecuentes,CABA,2025-01-08
+MEK-C00426,B2C,Insumos frecuentes,Buenos Aires,2025-08-02
+MEK-C00427,B2C,Compra ocasional,Buenos Aires,2025-12-06
+MEK-C00428,B2C,Insumos frecuentes,Córdoba,2025-03-01
+MEK-C00429,B2B,Insumos frecuentes,Santa Fe,2025-05-03
+MEK-C00430,B2C,Insumos frecuentes,CABA,2025-09-22
+MEK-C00431,B2B,Compra ocasional,CABA,2025-11-21
+MEK-C00432,B2C,Insumos frecuentes,CABA,2025-11-21
+MEK-C00433,B2C,Insumos frecuentes,Santa Fe,2025-10-25
+MEK-C00434,B2B,Compra ocasional,CABA,2025-09-28
+MEK-C00435,B2C,Compra ocasional,Mendoza,2025-07-14
+MEK-C00436,B2C,Insumos frecuentes,Córdoba,2025-07-02
+MEK-C00437,B2C,Insumos frecuentes,Santa Fe,2025-11-15
+MEK-C00438,B2B,Compra ocasional,Buenos Aires,2025-04-14
+MEK-C00439,B2C,Insumos frecuentes,Otras,2025-07-22
+MEK-C00440,B2C,Compra ocasional,CABA,2025-04-04
+MEK-C00441,B2C,Insumos frecuentes,CABA,2025-06-09
+MEK-C00442,B2C,Equipamiento,CABA,2025-11-03
+MEK-C00443,B2C,Compra ocasional,Buenos Aires,2025-01-29
+MEK-C00444,B2C,Insumos frecuentes,Mendoza,2025-07-14
+MEK-C00445,B2C,Compra ocasional,CABA,2025-04-23
+MEK-C00446,B2C,Compra ocasional,Santa Fe,2025-01-20
+MEK-C00447,B2C,Compra ocasional,Santa Fe,2025-06-02
+MEK-C00448,B2C,Insumos frecuentes,Mendoza,2025-02-22
+MEK-C00449,B2C,Compra ocasional,CABA,2025-02-20
+MEK-C00450,B2C,Compra ocasional,Buenos Aires,2025-11-17
+MEK-C00451,B2C,Compra ocasional,Buenos Aires,2025-09-24
+MEK-C00452,B2C,Insumos frecuentes,Santa Fe,2025-06-10
+MEK-C00453,B2C,Insumos frecuentes,Córdoba,2025-07-10
+MEK-C00454,B2C,Compra ocasional,Buenos Aires,2025-07-21
+MEK-C00455,B2B,Compra ocasional,Otras,2025-07-28
+MEK-C00456,B2C,Insumos frecuentes,Buenos Aires,2025-10-18
+MEK-C00457,B2C,Compra ocasional,Buenos Aires,2025-07-07
+MEK-C00458,B2C,Compra ocasional,Buenos Aires,2025-06-23
+MEK-C00459,B2C,Compra ocasional,Santa Fe,2025-06-03
+MEK-C00460,B2C,Compra ocasional,Buenos Aires,2025-10-29
+MEK-C00461,B2C,Compra ocasional,Buenos Aires,2025-07-06
+MEK-C00462,B2C,Equipamiento,CABA,2025-06-27
+MEK-C00463,B2C,Insumos frecuentes,Santa Fe,2025-12-01
+MEK-C00464,B2C,Insumos frecuentes,Otras,2025-05-15
+MEK-C00465,B2C,Compra ocasional,CABA,2025-06-24
+MEK-C00466,B2C,Compra ocasional,Mendoza,2025-01-02
+MEK-C00467,B2C,Compra ocasional,Córdoba,2025-05-21
+MEK-C00468,B2C,Compra ocasional,Córdoba,2025-02-25
+MEK-C00469,B2C,Insumos frecuentes,Buenos Aires,2025-04-16
+MEK-C00470,B2C,Compra ocasional,CABA,2025-07-27
+MEK-C00471,B2C,Compra ocasional,Buenos Aires,2025-02-21
+MEK-C00472,B2C,Compra ocasional,CABA,2025-10-01
+MEK-C00473,B2C,Insumos frecuentes,CABA,2025-11-01
+MEK-C00474,B2C,Compra ocasional,CABA,2025-01-30
+MEK-C00475,B2C,Compra ocasional,Buenos Aires,2025-08-26
+MEK-C00476,B2C,Equipamiento,CABA,2025-06-28
+MEK-C00477,B2C,Insumos frecuentes,Otras,2025-10-04
+MEK-C00478,B2C,Compra ocasional,Buenos Aires,2025-05-02
+MEK-C00479,B2C,Equipamiento,Buenos Aires,2025-04-17
+MEK-C00480,B2C,Compra ocasional,CABA,2025-08-08
+MEK-C00481,B2B,Equipamiento,CABA,2025-01-04
+MEK-C00482,B2B,Compra ocasional,CABA,2025-04-18
+MEK-C00483,B2C,Compra ocasional,Buenos Aires,2025-09-28
+MEK-C00484,B2C,Insumos frecuentes,CABA,2025-04-01
+MEK-C00485,B2C,Insumos frecuentes,Buenos Aires,2025-04-18
+MEK-C00486,B2C,Compra ocasional,Buenos Aires,2025-12-15
+MEK-C00487,B2C,Insumos frecuentes,Mendoza,2025-01-23
+MEK-C00488,B2C,Equipamiento,Santa Fe,2025-09-05
+MEK-C00489,B2B,Insumos frecuentes,Buenos Aires,2025-05-01
+MEK-C00490,B2C,Compra ocasional,Buenos Aires,2025-08-12
+MEK-C00491,B2C,Insumos frecuentes,Otras,2025-07-07
+MEK-C00492,B2C,Compra ocasional,Otras,2025-05-29
+MEK-C00493,B2B,Compra ocasional,Buenos Aires,2025-04-08
+MEK-C00494,B2C,Equipamiento,Buenos Aires,2025-05-27
+MEK-C00495,B2C,Equipamiento,Buenos Aires,2025-04-18
+MEK-C00496,B2B,Compra ocasional,Buenos Aires,2025-06-10
+MEK-C00497,B2C,Compra ocasional,Santa Fe,2025-03-19
+MEK-C00498,B2C,Compra ocasional,Buenos Aires,2025-02-21
+MEK-C00499,B2C,Equipamiento,Buenos Aires,2025-07-13
+MEK-C00500,B2B,Compra ocasional,Buenos Aires,2025-03-19
+MEK-C00501,B2C,Insumos frecuentes,Buenos Aires,2025-10-07
+MEK-C00502,B2C,Compra ocasional,CABA,2025-11-25
+MEK-C00503,B2C,Compra ocasional,Santa Fe,2025-06-04
+MEK-C00504,B2C,Compra ocasional,CABA,2025-02-07
+MEK-C00505,B2C,Compra ocasional,Buenos Aires,2025-03-05
+MEK-C00506,B2C,Compra ocasional,Buenos Aires,2025-08-23
+MEK-C00507,B2C,Insumos frecuentes,Buenos Aires,2025-08-25
+MEK-C00508,B2C,Compra ocasional,Buenos Aires,2025-01-02
+MEK-C00509,B2C,Compra ocasional,Buenos Aires,2025-07-25
+MEK-C00510,B2C,Insumos frecuentes,CABA,2025-03-31
+MEK-C00511,B2C,Insumos frecuentes,Buenos Aires,2025-04-30
+MEK-C00512,B2B,Compra ocasional,Santa Fe,2025-07-07
+MEK-C00513,B2C,Compra ocasional,Otras,2025-11-18
+MEK-C00514,B2C,Compra ocasional,Mendoza,2025-11-26
+MEK-C00515,B2C,Equipamiento,CABA,2025-01-04
+MEK-C00516,B2C,Insumos frecuentes,Mendoza,2025-12-14
+MEK-C00517,B2B,Equipamiento,Santa Fe,2025-01-08
+MEK-C00518,B2C,Compra ocasional,Buenos Aires,2025-01-31
+MEK-C00519,B2C,Compra ocasional,Santa Fe,2025-12-25
+MEK-C00520,B2C,Insumos frecuentes,CABA,2025-01-21
+MEK-C00521,B2C,Equipamiento,Buenos Aires,2025-06-04
+MEK-C00522,B2C,Compra ocasional,Buenos Aires,2025-07-09
+MEK-C00523,B2C,Compra ocasional,Santa Fe,2025-06-01
+MEK-C00524,B2C,Compra ocasional,Buenos Aires,2025-02-27
+MEK-C00525,B2C,Insumos frecuentes,CABA,2025-02-09
+MEK-C00526,B2C,Compra ocasional,Buenos Aires,2025-04-15
+MEK-C00527,B2C,Insumos frecuentes,CABA,2025-09-29
+MEK-C00528,B2C,Equipamiento,Santa Fe,2025-01-03
+MEK-C00529,B2C,Equipamiento,Buenos Aires,2025-11-20
+MEK-C00530,B2C,Compra ocasional,Buenos Aires,2025-11-07
+MEK-C00531,B2C,Compra ocasional,Buenos Aires,2025-02-03
+MEK-C00532,B2C,Compra ocasional,CABA,2025-04-01
+MEK-C00533,B2C,Compra ocasional,CABA,2025-12-01
+MEK-C00534,B2C,Insumos frecuentes,Buenos Aires,2025-11-30
+MEK-C00535,B2C,Insumos frecuentes,Santa Fe,2025-09-10
+MEK-C00536,B2C,Insumos frecuentes,Buenos Aires,2025-01-31
+MEK-C00537,B2C,Insumos frecuentes,Buenos Aires,2025-11-04
+MEK-C00538,B2B,Insumos frecuentes,CABA,2025-05-03
+MEK-C00539,B2C,Equipamiento,Buenos Aires,2025-07-16
+MEK-C00540,B2B,Insumos frecuentes,Buenos Aires,2025-08-21
+MEK-C00541,B2B,Compra ocasional,CABA,2025-03-26
+MEK-C00542,B2C,Compra ocasional,Mendoza,2025-06-27
+MEK-C00543,B2C,Insumos frecuentes,Buenos Aires,2025-08-18
+MEK-C00544,B2C,Compra ocasional,Buenos Aires,2025-09-03
+MEK-C00545,B2C,Compra ocasional,CABA,2025-10-19
+MEK-C00546,B2C,Insumos frecuentes,Buenos Aires,2025-11-11
+MEK-C00547,B2C,Insumos frecuentes,Otras,2025-03-11
+MEK-C00548,B2C,Compra ocasional,CABA,2025-03-18
+MEK-C00549,B2C,Compra ocasional,Buenos Aires,2025-08-14
+MEK-C00550,B2B,Equipamiento,CABA,2025-01-01
+MEK-C00551,B2C,Compra ocasional,Mendoza,2025-11-12
+MEK-C00552,B2C,Insumos frecuentes,Mendoza,2025-04-26
+MEK-C00553,B2C,Compra ocasional,Buenos Aires,2025-09-10
+MEK-C00554,B2B,Compra ocasional,Otras,2025-06-24
+MEK-C00555,B2C,Equipamiento,Buenos Aires,2025-05-02
+MEK-C00556,B2C,Equipamiento,CABA,2025-05-30
+MEK-C00557,B2C,Equipamiento,CABA,2025-04-25
+MEK-C00558,B2C,Compra ocasional,Buenos Aires,2025-04-24
+MEK-C00559,B2C,Compra ocasional,CABA,2025-06-11
+MEK-C00560,B2C,Compra ocasional,CABA,2025-01-30
+MEK-C00561,B2C,Compra ocasional,CABA,2025-12-19
+MEK-C00562,B2C,Compra ocasional,CABA,2025-07-28
+MEK-C00563,B2C,Equipamiento,Buenos Aires,2025-07-05
+MEK-C00564,B2C,Compra ocasional,Buenos Aires,2025-04-22
+MEK-C00565,B2C,Insumos frecuentes,Buenos Aires,2025-02-12
+MEK-C00566,B2C,Insumos frecuentes,Buenos Aires,2025-09-01
+MEK-C00567,B2C,Insumos frecuentes,CABA,2025-12-19
+MEK-C00568,B2C,Insumos frecuentes,Santa Fe,2025-12-07
+MEK-C00569,B2B,Compra ocasional,Mendoza,2025-07-19
+MEK-C00570,B2C,Compra ocasional,Otras,2025-11-26
+MEK-C00571,B2C,Compra ocasional,Otras,2025-03-12
+MEK-C00572,B2B,Insumos frecuentes,Buenos Aires,2025-01-03
+MEK-C00573,B2B,Compra ocasional,Santa Fe,2025-05-04
+MEK-C00574,B2C,Insumos frecuentes,Buenos Aires,2025-03-02
+MEK-C00575,B2C,Compra ocasional,Mendoza,2025-05-17
+MEK-C00576,B2C,Insumos frecuentes,Otras,2025-12-25
+MEK-C00577,B2C,Compra ocasional,Córdoba,2025-05-19
+MEK-C00578,B2C,Insumos frecuentes,Buenos Aires,2025-02-08
+MEK-C00579,B2C,Equipamiento,Mendoza,2025-03-15
+MEK-C00580,B2C,Insumos frecuentes,Córdoba,2025-11-18
+MEK-C00581,B2C,Compra ocasional,CABA,2025-03-21
+MEK-C00582,B2C,Insumos frecuentes,Buenos Aires,2025-07-14
+MEK-C00583,B2C,Insumos frecuentes,Otras,2025-01-17
+MEK-C00584,B2C,Compra ocasional,Buenos Aires,2025-09-22
+MEK-C00585,B2C,Insumos frecuentes,CABA,2025-03-22
+MEK-C00586,B2C,Insumos frecuentes,Buenos Aires,2025-07-12
+MEK-C00587,B2C,Insumos frecuentes,Buenos Aires,2025-08-19
+MEK-C00588,B2C,Compra ocasional,Buenos Aires,2025-11-13
+MEK-C00589,B2C,Compra ocasional,Córdoba,2025-03-09
+MEK-C00590,B2C,Insumos frecuentes,Buenos Aires,2025-11-22
+MEK-C00591,B2C,Insumos frecuentes,CABA,2025-06-24
+MEK-C00592,B2C,Insumos frecuentes,CABA,2025-07-08
+MEK-C00593,B2C,Compra ocasional,CABA,2025-01-27
+MEK-C00594,B2C,Equipamiento,Buenos Aires,2025-06-10
+MEK-C00595,B2C,Insumos frecuentes,CABA,2025-05-10
+MEK-C00596,B2C,Insumos frecuentes,Buenos Aires,2025-03-24
+MEK-C00597,B2C,Insumos frecuentes,CABA,2025-10-12
+MEK-C00598,B2C,Insumos frecuentes,Santa Fe,2025-06-19
+MEK-C00599,B2C,Compra ocasional,Buenos Aires,2025-02-24
+MEK-C00600,B2C,Insumos frecuentes,CABA,2025-10-24

@@ -1,0 +1,201 @@
+﻿mes,campaña,grupo_anuncios,termino_busqueda,impresiones,clics,costo_ars,compras_atribuidas,alta_intencion,sin_grupo_especifico,clics_oportunidad
+2026-01,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,2444,174,23737.3,3,True,False,0
+2026-02,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,939,71,35966.53,1,True,False,0
+2026-03,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,2300,95,54802.97,2,True,False,0
+2026-04,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,806,25,13761.04,0,True,False,0
+2026-05,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,303,17,2879.84,0,True,False,0
+2026-06,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,1249,39,19883.49,0,True,False,0
+2026-07,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,1267,81,13553.28,0,True,False,0
+2026-08,Search | Impresoras 3D,Impresoras generales,comprar impresora 3d,293,33,13475.6,3,True,False,0
+2026-01,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,666,36,20444.31,0,True,False,0
+2026-02,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,1060,87,27521.24,2,True,False,0
+2026-03,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,2156,100,38973.85,1,True,False,0
+2026-04,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,2730,145,73625.62,4,True,False,0
+2026-05,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,2454,153,63659.74,2,True,False,0
+2026-06,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,2101,115,52663.44,0,True,False,0
+2026-07,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,1139,56,24538.44,0,True,False,0
+2026-08,Search | Impresoras 3D,Impresoras generales,impresora 3d precio,297,26,8431.42,0,True,False,0
+2026-01,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,1435,87,53574.62,1,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,3368,280,178066.46,5,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,3115,149,21684.6,1,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,2539,131,54419.76,3,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,2351,143,90157.49,4,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,1598,60,18538.42,2,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,176,3,1798.81,0,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras generales,mejor impresora 3d,2062,182,100723.01,1,False,False,0
+2026-01,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,1357,39,7375.91,0,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,591,39,10903.54,0,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,2587,107,30451.06,0,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,242,6,800.07,0,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,3261,117,40169.28,2,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,1402,102,14669.0,1,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,2597,91,33043.93,3,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras por marca,impresora bambu lab,2307,42,15750.35,0,False,False,0
+2026-01,Search | Impresoras 3D,Impresoras por marca,impresora creality,3101,254,69947.98,3,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras por marca,impresora creality,1268,97,38123.69,0,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras por marca,impresora creality,2965,248,111042.33,3,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras por marca,impresora creality,501,38,11922.98,0,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras por marca,impresora creality,578,17,8336.9,0,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras por marca,impresora creality,787,25,12460.44,0,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras por marca,impresora creality,1180,22,12591.61,0,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras por marca,impresora creality,530,21,5270.63,0,False,False,0
+2026-01,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,1312,94,19183.97,4,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,2563,55,6785.75,4,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,2245,154,44801.32,2,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,3370,177,58369.74,4,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,726,43,25479.33,1,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,510,25,6949.94,0,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,3257,72,44511.08,1,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras por marca,impresora elegoo,3418,230,145411.45,2,False,False,0
+2026-01,Search | Insumos 3D,Filamentos,comprar filamento pla,1609,61,30642.3,0,True,False,0
+2026-02,Search | Insumos 3D,Filamentos,comprar filamento pla,2174,84,13056.05,1,True,False,0
+2026-03,Search | Insumos 3D,Filamentos,comprar filamento pla,205,14,2848.29,0,True,False,0
+2026-04,Search | Insumos 3D,Filamentos,comprar filamento pla,3127,204,119270.14,1,True,False,0
+2026-05,Search | Insumos 3D,Filamentos,comprar filamento pla,2851,114,14899.95,0,True,False,0
+2026-06,Search | Insumos 3D,Filamentos,comprar filamento pla,1337,58,19414.36,0,True,False,0
+2026-07,Search | Insumos 3D,Filamentos,comprar filamento pla,1153,34,18505.72,0,True,False,0
+2026-08,Search | Insumos 3D,Filamentos,comprar filamento pla,3469,165,35761.81,6,True,False,0
+2026-01,Search | Insumos 3D,Filamentos,filamento petg precio,425,41,10131.89,0,True,False,0
+2026-02,Search | Insumos 3D,Filamentos,filamento petg precio,1792,65,17867.92,0,True,False,0
+2026-03,Search | Insumos 3D,Filamentos,filamento petg precio,215,13,3392.0,0,True,False,0
+2026-04,Search | Insumos 3D,Filamentos,filamento petg precio,2671,61,10009.75,0,True,False,0
+2026-05,Search | Insumos 3D,Filamentos,filamento petg precio,649,25,16150.28,0,True,False,0
+2026-06,Search | Insumos 3D,Filamentos,filamento petg precio,501,31,15379.39,0,True,False,0
+2026-07,Search | Insumos 3D,Filamentos,filamento petg precio,1217,48,9528.47,0,True,False,0
+2026-08,Search | Insumos 3D,Filamentos,filamento petg precio,2037,68,12484.92,1,True,False,0
+2026-01,Search | Insumos 3D,Filamentos,filamento para impresora 3d,535,27,5075.99,0,False,False,0
+2026-02,Search | Insumos 3D,Filamentos,filamento para impresora 3d,3207,51,21162.84,0,False,False,0
+2026-03,Search | Insumos 3D,Filamentos,filamento para impresora 3d,753,21,5090.25,0,False,False,0
+2026-04,Search | Insumos 3D,Filamentos,filamento para impresora 3d,670,65,19263.97,2,False,False,0
+2026-05,Search | Insumos 3D,Filamentos,filamento para impresora 3d,2449,226,120101.88,1,False,False,0
+2026-06,Search | Insumos 3D,Filamentos,filamento para impresora 3d,1044,23,6499.48,0,False,False,0
+2026-07,Search | Insumos 3D,Filamentos,filamento para impresora 3d,3276,109,19666.37,1,False,False,0
+2026-08,Search | Insumos 3D,Filamentos,filamento para impresora 3d,1806,47,9089.78,0,False,False,0
+2026-01,Search | Insumos 3D,Resinas,resina para impresora 3d,2356,41,10975.01,0,False,False,0
+2026-02,Search | Insumos 3D,Resinas,resina para impresora 3d,1070,27,8200.86,0,False,False,0
+2026-03,Search | Insumos 3D,Resinas,resina para impresora 3d,2137,55,30850.36,1,False,False,0
+2026-04,Search | Insumos 3D,Resinas,resina para impresora 3d,1942,81,12142.79,2,False,False,0
+2026-05,Search | Insumos 3D,Resinas,resina para impresora 3d,215,19,6022.92,1,False,False,0
+2026-06,Search | Insumos 3D,Resinas,resina para impresora 3d,1453,38,4441.32,0,False,False,0
+2026-07,Search | Insumos 3D,Resinas,resina para impresora 3d,501,37,12072.68,1,False,False,0
+2026-08,Search | Insumos 3D,Resinas,resina para impresora 3d,935,86,55703.28,0,False,False,0
+2026-01,Search | Insumos 3D,Resinas,comprar resina uv,1582,81,18072.13,1,True,False,0
+2026-02,Search | Insumos 3D,Resinas,comprar resina uv,3410,300,66103.98,3,True,False,0
+2026-03,Search | Insumos 3D,Resinas,comprar resina uv,3090,207,110398.65,1,True,False,0
+2026-04,Search | Insumos 3D,Resinas,comprar resina uv,2988,85,17610.71,0,True,False,0
+2026-05,Search | Insumos 3D,Resinas,comprar resina uv,334,12,7589.1,0,True,False,0
+2026-06,Search | Insumos 3D,Resinas,comprar resina uv,433,7,1919.13,0,True,False,0
+2026-07,Search | Insumos 3D,Resinas,comprar resina uv,3096,65,10581.77,2,True,False,0
+2026-08,Search | Insumos 3D,Resinas,comprar resina uv,2164,67,28993.64,0,True,False,0
+2026-01,Search | Insumos 3D,Repuestos,repuestos impresora 3d,1706,40,10984.62,1,False,False,0
+2026-02,Search | Insumos 3D,Repuestos,repuestos impresora 3d,1203,102,22174.32,1,False,False,0
+2026-03,Search | Insumos 3D,Repuestos,repuestos impresora 3d,3276,118,56247.26,2,False,False,0
+2026-04,Search | Insumos 3D,Repuestos,repuestos impresora 3d,3273,208,131326.03,6,False,False,0
+2026-05,Search | Insumos 3D,Repuestos,repuestos impresora 3d,2578,97,15418.46,1,False,False,0
+2026-06,Search | Insumos 3D,Repuestos,repuestos impresora 3d,3336,164,55490.79,1,False,False,0
+2026-07,Search | Insumos 3D,Repuestos,repuestos impresora 3d,1847,22,12241.86,0,False,False,0
+2026-08,Search | Insumos 3D,Repuestos,repuestos impresora 3d,2847,71,31130.11,2,False,False,0
+2026-01,Search | Insumos 3D,Repuestos,boquilla impresora 3d,2212,87,46609.01,4,False,False,0
+2026-02,Search | Insumos 3D,Repuestos,boquilla impresora 3d,3086,107,62096.96,2,False,False,0
+2026-03,Search | Insumos 3D,Repuestos,boquilla impresora 3d,1584,64,12931.79,2,False,False,0
+2026-04,Search | Insumos 3D,Repuestos,boquilla impresora 3d,1590,55,7907.19,1,False,False,0
+2026-05,Search | Insumos 3D,Repuestos,boquilla impresora 3d,1977,19,2463.72,0,False,False,0
+2026-06,Search | Insumos 3D,Repuestos,boquilla impresora 3d,980,85,53017.93,0,False,False,0
+2026-07,Search | Insumos 3D,Repuestos,boquilla impresora 3d,1826,154,15785.73,2,False,False,0
+2026-08,Search | Insumos 3D,Repuestos,boquilla impresora 3d,1494,27,14150.8,0,False,False,0
+2026-01,Search | Marca,Meklab,meklab 3d,517,22,14266.03,0,False,False,0
+2026-02,Search | Marca,Meklab,meklab 3d,1363,52,10809.71,0,False,False,0
+2026-03,Search | Marca,Meklab,meklab 3d,2065,136,25521.84,2,False,False,0
+2026-04,Search | Marca,Meklab,meklab 3d,835,58,36421.49,2,False,False,0
+2026-05,Search | Marca,Meklab,meklab 3d,2864,235,119470.43,1,False,False,0
+2026-06,Search | Marca,Meklab,meklab 3d,1831,112,41759.11,3,False,False,0
+2026-07,Search | Marca,Meklab,meklab 3d,1880,58,9936.52,1,False,False,0
+2026-08,Search | Marca,Meklab,meklab 3d,2177,131,75860.92,1,False,False,0
+2026-01,Search | Marca,Meklab,meklab impresoras,474,30,11644.91,0,False,False,0
+2026-02,Search | Marca,Meklab,meklab impresoras,1344,129,14882.99,4,False,False,0
+2026-03,Search | Marca,Meklab,meklab impresoras,2673,235,110878.04,1,False,False,0
+2026-04,Search | Marca,Meklab,meklab impresoras,2703,125,45344.92,0,False,False,0
+2026-05,Search | Marca,Meklab,meklab impresoras,1653,107,50631.25,3,False,False,0
+2026-06,Search | Marca,Meklab,meklab impresoras,2381,123,60285.71,0,False,False,0
+2026-07,Search | Marca,Meklab,meklab impresoras,1527,33,18911.67,0,False,False,0
+2026-08,Search | Marca,Meklab,meklab impresoras,2390,175,82389.66,4,False,False,0
+2026-01,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,198,9,2815.96,0,True,True,9
+2026-01,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,590,23,10375.63,0,True,True,23
+2026-01,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,1487,61,29363.8,1,True,False,0
+2026-01,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,145,3,1942.92,0,True,True,3
+2026-01,Search | Insumos 3D,Filamentos,precio filamento petg negro,798,31,9459.16,2,True,False,0
+2026-01,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,161,5,2241.17,0,True,True,5
+2026-01,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,749,30,9528.09,1,True,True,30
+2026-01,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,1102,58,9603.65,0,False,False,0
+2026-01,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,1428,56,35954.26,1,False,False,0
+2026-01,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,934,45,23658.65,0,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,1437,68,23661.93,1,True,True,68
+2026-02,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,1261,52,26954.23,0,True,True,52
+2026-02,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,1362,61,36253.7,0,True,False,0
+2026-02,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,405,17,8286.37,0,True,True,17
+2026-02,Search | Insumos 3D,Filamentos,precio filamento petg negro,924,38,10182.08,2,True,False,0
+2026-02,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,805,34,8865.42,1,True,True,34
+2026-02,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,1449,62,35653.57,0,True,True,62
+2026-02,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,730,34,7887.04,0,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,684,38,19592.68,0,False,False,0
+2026-02,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,750,37,12919.8,0,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,763,41,21943.64,0,True,True,41
+2026-03,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,873,50,7797.47,0,True,True,50
+2026-03,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,228,10,3515.35,0,True,False,0
+2026-03,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,1118,50,32283.36,1,True,True,50
+2026-03,Search | Insumos 3D,Filamentos,precio filamento petg negro,250,11,6218.88,0,True,False,0
+2026-03,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,89,3,1786.71,0,True,True,3
+2026-03,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,1297,54,16946.16,1,True,True,54
+2026-03,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,814,41,10180.25,0,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,1407,62,9696.74,1,False,False,0
+2026-03,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,749,36,4011.85,0,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,605,21,10329.97,1,True,True,21
+2026-04,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,864,38,18322.72,0,True,True,38
+2026-04,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,960,36,22549.73,1,True,False,0
+2026-04,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,332,18,7474.01,0,True,True,18
+2026-04,Search | Insumos 3D,Filamentos,precio filamento petg negro,129,6,3147.21,0,True,False,0
+2026-04,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,332,12,3457.94,1,True,True,12
+2026-04,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,496,26,8326.02,0,True,True,26
+2026-04,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,976,38,5641.85,0,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,530,21,2383.01,0,False,False,0
+2026-04,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,1315,50,13001.98,2,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,157,9,4979.46,0,True,True,9
+2026-05,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,1276,58,25802.62,0,True,True,58
+2026-05,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,416,31,8559.33,0,True,False,0
+2026-05,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,1205,56,28905.37,2,True,True,56
+2026-05,Search | Insumos 3D,Filamentos,precio filamento petg negro,1356,52,31657.05,0,True,False,0
+2026-05,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,813,44,23434.27,0,True,True,44
+2026-05,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,398,25,12651.26,1,True,True,25
+2026-05,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,974,47,18493.52,1,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,1314,60,35266.3,4,False,False,0
+2026-05,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,563,30,18046.59,0,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,133,5,761.41,0,True,True,5
+2026-06,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,879,38,22465.37,3,True,True,38
+2026-06,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,1432,77,15790.04,1,True,False,0
+2026-06,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,1212,41,26286.41,0,True,True,41
+2026-06,Search | Insumos 3D,Filamentos,precio filamento petg negro,86,6,1515.95,0,True,False,0
+2026-06,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,1238,63,22685.01,0,True,True,63
+2026-06,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,1298,64,15620.16,2,True,True,64
+2026-06,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,109,6,2290.66,0,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,905,46,19907.08,0,False,False,0
+2026-06,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,1007,40,9531.58,1,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,493,33,7710.07,1,True,True,33
+2026-07,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,699,33,16455.01,0,True,True,33
+2026-07,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,812,44,26442.15,0,True,False,0
+2026-07,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,736,31,16404.14,0,True,True,31
+2026-07,Search | Insumos 3D,Filamentos,precio filamento petg negro,98,4,1454.34,0,True,False,0
+2026-07,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,695,29,11605.86,1,True,True,29
+2026-07,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,100,6,3658.54,0,True,True,6
+2026-07,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,203,11,2610.71,0,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,1056,34,7689.04,0,False,False,0
+2026-07,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,891,48,21270.44,0,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras generales,comprar impresora bambu lab a1,1025,51,31187.51,0,True,True,51
+2026-08,Search | Impresoras 3D,Impresoras generales,precio impresora creality ender,1453,69,28616.39,0,True,True,69
+2026-08,Search | Impresoras 3D,Impresoras por marca,comprar impresora elegoo mars,690,27,4800.81,0,True,False,0
+2026-08,Search | Insumos 3D,Filamentos,comprar filamento pla bambu lab,1466,80,50146.38,2,True,True,80
+2026-08,Search | Insumos 3D,Filamentos,precio filamento petg negro,840,39,6754.19,1,True,False,0
+2026-08,Search | Insumos 3D,Repuestos,comprar boquilla impresora creality,1103,42,4275.9,0,True,True,42
+2026-08,Search | Insumos 3D,Resinas,comprar resina elegoo abs like,625,31,12156.17,0,True,True,31
+2026-08,Search | Impresoras 3D,Impresoras generales,impresora 3d para principiantes,573,17,8177.36,0,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras generales,como funciona una impresora 3d,1387,54,32398.34,0,False,False,0
+2026-08,Search | Impresoras 3D,Impresoras generales,tutorial impresion 3d,303,13,4837.18,0,False,False,0

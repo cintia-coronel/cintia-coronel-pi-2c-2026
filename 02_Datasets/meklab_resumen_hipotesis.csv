@@ -1,0 +1,6 @@
+﻿hipotesis,metodo,indicador,valor,unidad,umbral,resultado,limitacion
+H1,Análisis de términos de búsqueda,Porcentaje de clics de oportunidad,10.69,%,15.0,No cumple,Evaluación sobre términos de búsqueda sintéticos
+H2,Distribución de inversión y compras atribuidas,Categorías que cumplen ambas condiciones,0.0,categorías,,No cumple,Atribución simulada de Google Ads
+H3,Reglas de asociación Apriori,Reglas que superan confianza y lift,0.0,reglas,,No se confirma,No se demuestra aprovechamiento comercial de las asociaciones
+H4,Cruce de sesiones pagas con disponibilidad,Sesiones hacia productos con stock crítico,37.11,%,20.0,Cumple exploratoriamente,Inventario sin historial mensual; stock bajo de 1 a 2 unidades; 48.93% de sesiones con cantidad de stock desconocida
+H5,K-Means y análisis de demanda por clúster,Clústeres de compradores identificados,5.0,clústeres,3.0,Cumplimiento parcial,Segmentación basada en compras; sin navegación identificada por cliente

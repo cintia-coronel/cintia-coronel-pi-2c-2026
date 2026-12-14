@@ -1,0 +1,66 @@
+﻿nombre,categorias,marca,precio,precio_regular,en_oferta,en_stock,backorder,stock_texto,peso_kg,producto_id,sku_meklab,sku_referencia,categoria_analitica
+Bambu Lab X2D Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,3717900.0,3717900.0,False,True,False,2 disponibles (puede reservarse),22,MEK-P0001,MEK-SKU-0001,X2D-COMBO,Impresoras
+"Filamento 3d PA6 CF 1,75mm 1kg Flashforge","Filamentos, Insumos 3d",Flashforge,97600.0,97600.0,False,True,False,4 disponibles,1.3,MEK-P0002,MEK-SKU-0002,6937120318149,Filamentos
+"Filamento 3d ABS con Fibra de Vidrio 1,75mm 1kg Flashforge","Filamentos, Insumos 3d",Flashforge,97600.0,97600.0,False,True,False,1 disponibles,1.3,MEK-P0003,MEK-SKU-0003,6937120323419,Filamentos
+"Filamento 3d PLA SILK 1,75mm 1kg Flashforge","Filamentos, Insumos 3d",Flashforge,26750.0,26750.0,False,True,False,,1.3,MEK-P0004,MEK-SKU-0004,,Filamentos
+Bambu Lab A2L,"Bambu Lab, Impresoras 3d",Bambu Lab,1236500.0,1236500.0,False,True,True,Disponible para reserva,22,MEK-P0005,MEK-SKU-0005,A2L,Impresoras
+Bambu Lab A2L Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,1649600.0,1649600.0,False,True,True,Disponible para reserva,22,MEK-P0006,MEK-SKU-0006,A2L-COMBO,Impresoras
+Bambu Lab H2S Full Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,6873900.0,6873900.0,False,True,True,Disponible para reserva,22,MEK-P0007,MEK-SKU-0007,H2S-FULL-COMBO,Impresoras
+Bambu Lab H2D Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,6330900.0,6330900.0,False,True,True,Disponible para reserva,22,MEK-P0008,MEK-SKU-0008,H2D-COMBO,Impresoras
+Bambu Lab H2C Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,7959900.0,7959900.0,False,True,True,Disponible para reserva,22,MEK-P0009,MEK-SKU-0009,H2C-COMBO,Impresoras
+Bambu Lab H2S Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,4701900.0,4701900.0,False,True,True,Disponible para reserva,22,MEK-P0010,MEK-SKU-0010,H2S-COMBO,Impresoras
+Ac Board Bambu Lab A1,"Insumos 3d, Repuestos",Bambu Lab,58850.0,58850.0,False,False,False,Sin existencias,0.5,MEK-P0011,MEK-SKU-0011,DLB021-V2,Repuestos
+Limpiador de Purga Bambu Lab A1 / A1 Mini,"Insumos 3d, Repuestos",Bambu Lab,20000.0,20000.0,False,True,False,2 disponibles,0.5,MEK-P0012,MEK-SKU-0012,FAC021-N,Repuestos
+"Filamento 3d PETG PRO 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,23625.0,23625.0,False,True,False,,1.3,MEK-P0013,MEK-SKU-0013,,Filamentos
+Elegoo Centauri Carbon 2 Combo,"Elegoo, Impresoras 3d",Elegoo,1424900.0,1424900.0,False,True,True,Disponible para reserva,21,MEK-P0014,MEK-SKU-0014,CENTAURI-CARBON2-COMBO,Impresoras
+Sensor de filamento Bambu Lab A1,"Insumos 3d, Repuestos",Bambu Lab,24075.0,24075.0,False,True,False,1 disponibles,0.5,MEK-P0015,MEK-SKU-0015,FAE010,Repuestos
+"Filamento 3D PLA FLEX ESSENTIA PrintaLot 1kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,29997.0,29997.0,False,True,False,,5.5,MEK-P0016,MEK-SKU-0016,,Filamentos
+"Filamento 3d FLEX Printalot 0,5kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,25359.0,25359.0,False,False,False,Sin existencias,1,MEK-P0017,MEK-SKU-0017,,Filamentos
+Secadora Creality UW-03,Impresoras 3d,Creality,440000.0,440000.0,False,True,False,1 disponibles (puede reservarse),12,MEK-P0018,MEK-SKU-0018,UW-03,Impresoras
+"Filamento 3D PETG PrintaLot 5kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,89670.0,89670.0,False,True,False,,5.5,MEK-P0019,MEK-SKU-0019,,Filamentos
+"Filamento 3D PLA PrintaLot 5kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,101850.0,101850.0,False,False,False,Sin existencias,1,MEK-P0020,MEK-SKU-0020,,Filamentos
+Hotend Elegoo Neptune 4 Plus / 4 Max,"Insumos 3d, Repuestos",Elegoo,53500.0,53500.0,False,True,False,2 disponibles,0.5,MEK-P0021,MEK-SKU-0021,202060032,Repuestos
+Resina UV Estandar V2.0 1kg Elegoo,"Insumos 3d, Resinas",Elegoo,47099.0,47099.0,False,True,False,,1.2,MEK-P0022,MEK-SKU-0022,,Resinas
+Bambu Lab P1S Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,2019900.0,2019900.0,False,True,False,3 disponibles (puede reservarse),22,MEK-P0023,MEK-SKU-0023,P1S-COMBO,Impresoras
+Flashforge Creator 5 PRO,"Flashforge, Impresoras 3d",Flashforge,2264900.0,2264900.0,False,True,True,Disponible para reserva,12,MEK-P0024,MEK-SKU-0024,CREATOR-5PRO,Impresoras
+Flashforge Creator 5,"Flashforge, Impresoras 3d",Flashforge,1931900.0,1931900.0,False,True,True,Disponible para reserva,12,MEK-P0025,MEK-SKU-0025,CREATOR-5,Impresoras
+Cama Pei texturado Bambu Lab A1-P1S-P1P-X1C,"Insumos 3d, Repuestos",Bambu Lab,101850.0,101850.0,False,True,False,2 disponibles,0.5,MEK-P0026,MEK-SKU-0026,FAP007,Repuestos
+"Filamento 3d PLA Fibra de Carbono 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,32300.0,32300.0,False,True,False,5 disponibles,1.3,MEK-P0027,MEK-SKU-0027,502030464,Filamentos
+Ams Lite Hub,"Insumos 3d, Repuestos",Bambu Lab,22470.0,22470.0,False,False,False,Sin existencias,0.5,MEK-P0028,MEK-SKU-0028,SA006-N,Repuestos
+Hotend Bambu Lab A1 Series,"Insumos 3d, Repuestos",Bambu Lab,71690.0,71690.0,False,True,False,1 disponibles,0.5,MEK-P0029,MEK-SKU-0029,FAH012,Repuestos
+Hotend Elegoo OrangeStorm GIGA,"Insumos 3d, Repuestos",Elegoo,65000.0,65000.0,False,True,False,2 disponibles,0.5,MEK-P0030,MEK-SKU-0030,202060034,Repuestos
+Nozzle para Elegoo OrangeStorm GIGA,"Insumos 3d, Repuestos",Elegoo,9900.0,9900.0,False,True,False,,1.3,MEK-P0031,MEK-SKU-0031,,Repuestos
+Nozzle para Elegoo Neptune 4 / 4 Pro,"Insumos 3d, Repuestos",Elegoo,2200.0,2200.0,False,True,False,,1.3,MEK-P0032,MEK-SKU-0032,,Repuestos
+Nozzle para Elegoo Neptune 4 Plus / 4 Max,"Insumos 3d, Repuestos",Elegoo,3080.0,3080.0,False,True,False,,1.3,MEK-P0033,MEK-SKU-0033,,Repuestos
+Nozzle para Flashforge AD5M Original,"Insumos 3d, Repuestos",Flashforge,60455.0,60455.0,False,False,False,Sin existencias,1.3,MEK-P0034,MEK-SKU-0034,,Repuestos
+Bambu Lab P1S,"Bambu Lab, Impresoras 3d",Bambu Lab,1480900.0,1480900.0,False,True,False,2 disponibles (puede reservarse),22,MEK-P0035,MEK-SKU-0035,P1S,Impresoras
+"Filamento 3d Pla FLEX Printalot 1 kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,26000.0,26000.0,False,True,False,,1,MEK-P0036,MEK-SKU-0036,,Filamentos
+Hotend Bambu Lab A1-A1 Mini,"Insumos 3d, Repuestos",Bambu Lab,27700.0,27700.0,False,True,False,,1.3,MEK-P0037,MEK-SKU-0037,,Repuestos
+Snapmaker U1,"Impresoras 3d, Preventa, Snapmaker",Snapmaker,2790000.0,2790000.0,False,True,False,1 disponibles (puede reservarse),50,MEK-P0038,MEK-SKU-0038,SNAP,Impresoras
+Bambu Lab P2S,"Bambu Lab, Impresoras 3d, Preventa",Bambu Lab,2081900.0,2081900.0,False,True,False,2 disponibles (puede reservarse),19,MEK-P0039,MEK-SKU-0039,P2S,Impresoras
+Bambu Lab P2S Combo,"Bambu Lab, Impresoras 3d, Preventa",Bambu Lab,3001900.0,3001900.0,False,True,False,6 disponibles (puede reservarse),22,MEK-P0040,MEK-SKU-0040,P2S-COMBO,Impresoras
+"Filamento 3d Petg 1,75mm 1kg Printalot","Filamentos, Insumos 3d",PrintaLot,22000.0,22000.0,False,True,False,,1.3,MEK-P0041,MEK-SKU-0041,,Filamentos
+Kit Nozzle x4 Creality K2 Plus,"Insumos 3d, Repuestos",Creality,120000.0,120000.0,False,False,False,Sin existencias,0.3,MEK-P0042,MEK-SKU-0042,4008030075,Repuestos
+"Filamento 3d PLA 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,26750.0,26750.0,False,True,False,1 disponibles,1.3,MEK-P0043,MEK-SKU-0043,,Filamentos
+Cama de vidrio Carborundum 315*315mm Creality,"Insumos 3d, Repuestos",Creality,37450.0,37450.0,False,True,False,1 disponibles,0.250,MEK-P0044,MEK-SKU-0044,4004090065,Repuestos
+Elegoo Neptune 4 Max,"Elegoo, Impresoras 3d",Elegoo,1081900.0,1081900.0,False,True,False,6 disponibles (puede reservarse),12,MEK-P0045,MEK-SKU-0045,NEPTUNE-4MAX,Impresoras
+Nozzle para Flashforge AD5X Original,"Insumos 3d, Repuestos",Flashforge,20330.0,20330.0,False,True,False,,1.3,MEK-P0046,MEK-SKU-0046,,Repuestos
+"Filamento 3d ABS 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,28890.0,28890.0,False,True,False,,1.3,MEK-P0047,MEK-SKU-0047,,Filamentos
+"Filamento 3d TPU 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,43100.0,43100.0,False,True,False,,1.3,MEK-P0048,MEK-SKU-0048,,Filamentos
+Cama para Bambu Lab A1 Mini,"Insumos 3d, Repuestos",Bambu Lab,42999.0,42999.0,False,True,False,,0.250,MEK-P0049,MEK-SKU-0049,,Repuestos
+Resina UV Estandar Plus 0.5kg Creality,"Insumos 3d, Resinas",Creality,32099.0,32099.0,False,True,False,1 disponibles,0.7,MEK-P0050,MEK-SKU-0050,,Resinas
+Resina uv estandar 1kg Elegoo,"Insumos 3d, Resinas",Elegoo,46199.0,46199.0,False,True,False,,1.2,MEK-P0051,MEK-SKU-0051,,Resinas
+Bambu Lab A1 Mini Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,1056900.0,1056900.0,False,True,True,Disponible para reserva,12,MEK-P0052,MEK-SKU-0052,A1MINICOMBO,Impresoras
+"Filamento 3d Petg Rápido 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,24100.0,24100.0,False,True,False,,1.3,MEK-P0053,MEK-SKU-0053,,Filamentos
+Spray Adhesivo 400ml,Insumos 3d,PrintaLot,6000.0,6000.0,False,True,False,32 disponibles,0.290,MEK-P0054,MEK-SKU-0054,CVARSPRAR005,Otros insumos
+Elegoo Centauri Carbon,"Elegoo, Impresoras 3d",Elegoo,1063900.0,1063900.0,False,True,False,1 disponibles (puede reservarse),21,MEK-P0055,MEK-SKU-0055,CENTAURI-CARBON,Impresoras
+"Filamento 3d Pla Silk 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,26750.0,26750.0,False,True,False,,1.3,MEK-P0056,MEK-SKU-0056,,Filamentos
+"Filamento 3d PLA 1,75mm 1kg FilaMAX","Filamentos, Insumos 3d",FilaMAX,21400.0,21400.0,False,True,False,,1,MEK-P0057,MEK-SKU-0057,,Filamentos
+Elegoo Orange Storm Giga,"Elegoo, Impresoras 3d",Elegoo,8618900.0,8618900.0,False,True,True,Disponible para reserva,145,MEK-P0058,MEK-SKU-0058,GIGA,Impresoras
+Bambu Lab A1 Mini,"Bambu Lab, Impresoras 3d",Bambu Lab,578900.0,578900.0,False,True,False,8 disponibles (puede reservarse),12,MEK-P0059,MEK-SKU-0059,A1MINI,Impresoras
+Flashforge AD5X,"Flashforge, Impresoras 3d",Flashforge,906900.0,906900.0,False,True,False,2 disponibles (puede reservarse),12,MEK-P0060,MEK-SKU-0060,FLASHFORGE5,Impresoras
+"Filamento 3d Pla Mate 1,75mm 1kg Elegoo","Filamentos, Insumos 3d",Elegoo,26750.0,26750.0,False,True,False,,1,MEK-P0061,MEK-SKU-0061,,Filamentos
+Bambu Lab A1 Combo,"Bambu Lab, Impresoras 3d",Bambu Lab,1464900.0,1464900.0,False,True,False,10 disponibles (puede reservarse),12,MEK-P0062,MEK-SKU-0062,A1-COMBO,Impresoras
+"Filamento 3d Pla Printalot 1 kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,25145.0,25145.0,False,True,False,,1,MEK-P0063,MEK-SKU-0063,,Filamentos
+Bambu Lab A1,"Bambu Lab, Impresoras 3d",Bambu Lab,968900.0,968900.0,False,True,False,7 disponibles (puede reservarse),12,MEK-P0064,MEK-SKU-0064,BAMBULABA1,Impresoras
+"Filamento 3d Pla Silk Printalot 1 kg 1,75 mm","Filamentos, Insumos 3d",PrintaLot,28599.0,28599.0,False,True,False,1 disponibles,1,MEK-P0065,MEK-SKU-0065,,Filamentos
